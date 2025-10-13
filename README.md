@@ -6,7 +6,8 @@ In this assignment, I will be using **_python_** as the language generate simple
 #### Time Signature 4 on 4
 #### Tempo: Around 90 bpm
 #### Timer: Around 1:39 Seconds.
->#### Overall, I need to create a structure with code that can trigger every sound of the instrument, while follow the ![music sheet](https://s3.amazonaws.com/halleonard-pagepreviews/UG_ff97ed6500121b7f.png)<>
+>#### Overall, I need to create a structure with code that can trigger every sound of the instrument, while follow the
+![musicsheet](https://www.music-for-music-teachers.com/images/xtwinkle-piano-easy.gif.pagespeed.ic.xyk2Wg3Efw.png)
 ### Output
 #### This program will produce a link that can generate digital music that can be played by most **major brand computer** while by hitting the _enter_ button
 Here is a similar product that [I want to make](https://youtube.com/shorts/4s-3l-e3ONc?si=_KIgfkGxBVvuWMTS) I will say this will be looks like a plan text or code on python.
